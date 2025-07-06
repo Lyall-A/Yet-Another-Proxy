@@ -34,6 +34,7 @@
     "servicesLocation": "example_services",
     "realIPHeaders": [
         "X-Real-IP",
+        "X-Forwarded-For",
         "CF-Connecting-IP"
     ],
     "defaultServiceOptions": {
@@ -56,6 +57,7 @@
         "users": [],
         "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
         "passwordKey": null,
+        "applyRealIp": "X-Forwarded-For",
         "modifiedRequestHeaders": [
             ["Host", "{{service.originHost}}:{{service.originPort}}"]
         ],

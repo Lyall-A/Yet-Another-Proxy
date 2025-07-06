@@ -323,6 +323,7 @@ function handleRequest(http, connection, proxy) {
         if (service.modifiedRequestHeaders) {
             modifyHeaders(service.modifiedRequestHeaders, http, formatStringObject);
         }
+        if (service.applyRealIp) http.setHeader(service.applyRealIp, realAddress || address);
 
         // Force target
         if (service.forceTarget) {
