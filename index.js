@@ -140,7 +140,7 @@ function handleRequest(http, connection, proxy) {
     const host = http.getHeader("Host");
     const hostname = host?.split(":")[0];
     const address = connection.clientConnection.remoteAddress;
-    const realAddress = http.headers.find(([key, value]) => config.realIPHeaders?.includes(key))?.[1];
+    const realAddress = config.realIPHeaders?.map(i => http.getHeader(i)).filter(i => i)[0];
     const formattedAddress = `${address}${realAddress ? ` (${realAddress})` : ""}`;
     const sameNetworkPublically = publicAddress === (realAddress || address);
     const sameNetworkLocally = matchAddress(realAddress || address, constants.localAddresses) ? true : false;
