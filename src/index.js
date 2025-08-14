@@ -13,7 +13,7 @@ const parseConfig = require("./utils/parseConfig");
 const parseArgs = require("./utils/parseArgs");
 const getPublicAddress = require("./utils/getPublicAddress");
 const modifyHeaders = require("./utils/modifyHeaders");
-const Proxy = require("./src/Proxy");
+const Proxy = require("./lib/Proxy");
 
 // CLI arguments
 const args = parseArgs(process.argv.slice(2), constants.argOptions);

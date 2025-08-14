@@ -24,14 +24,14 @@
         "headers": null,
         "json": null
     },
-    "pagesLocation": "example_pages",
+    "pagesLocation": "../example_pages",
     "pageLocations": {
         "authentication": "authentication.html",
         "unknownHost": "unknown-host.html",
         "bypassTest": "bypass-test.html",
         "connectionLimit": "connection-limit-reached.html"
     },
-    "servicesLocation": "example_services",
+    "servicesLocation": "../example_services",
     "realIPHeaders": [
         "X-Real-IP",
         "X-Forwarded-For",
